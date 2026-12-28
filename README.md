@@ -1,21 +1,7 @@
-# Magnification
+# Magnify Link
 
-[Try it on your phone](https://nihal-nihal.github.io/magnification-effect/)
+A brass lens brings a miniature page into focus. The preview pans across the link and the handle swings with your movement.
 
-Touch brings neighbouring app icons into focus along a compact dark dock.
+Hover or drag over the underlined links. Tap to visit.
 
-**Gesture** — Slide along the dock. Use the circular arrow to reset.
-
-A standalone HTML Canvas study by Nihal Ghotale. Inspired by [Philip Davis’s SwiftUI experiment](https://x.com/philipcdavis/status/1519697336498520065). Independent browser implementation, with no embedded reference footage or third-party runtime.
-
-## Run locally
-
-Serve this folder with `python3 -m http.server 8080`, then visit http://localhost:8080.
-Use the HTTPS demo on mobile for device sensors where supported. Touch and mouse also work.
-
-- `effect.js` contains the drawing and simulation.
-- `input.js` handles resizing, animation timing and input.
-
-## Preview
-
-[Watch the demo](./demo.mp4)
+Open index.html in a modern browser. The silent demo.mp4 shows a sample gesture.

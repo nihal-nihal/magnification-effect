@@ -40,7 +40,7 @@ function run(width,height,draw,gesture){
     if(e.type==='pointerdown'){
       if(id!=null||e.button!==0)return;
       id=e.pointerId;canvas.setPointerCapture(id);
-    }else if(e.pointerId!==id)return;
+    }else if(e.pointerId!==id && !(id==null && e.type==="pointermove" && e.pointerType==="mouse"))return;
     const rect=canvas.getBoundingClientRect();
     const type=e.type==='pointerdown'?'start':e.type==='pointermove'?'move':'end';
     send(type,(e.clientX-rect.left-ox)/scale,(e.clientY-rect.top-oy)/scale);
