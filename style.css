@@ -1,9 +1,31 @@
-*{box-sizing:border-box}
-body{margin:0;background:#000;color:white;font:14px -apple-system,system-ui,sans-serif;height:100dvh;overflow:hidden;overscroll-behavior:none}
-main,canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
-canvas:active{cursor:grabbing}
-canvas:focus:not(:focus-visible){outline:none}
-header{position:fixed;right:16px;top:max(12px,env(safe-area-inset-top));z-index:5}
-h1,footer,#reset{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-button{background:#7773;backdrop-filter:blur(8px);border:none;color:inherit;font:inherit;padding:10px 16px;border-radius:32px;cursor:pointer}
-button[aria-pressed=true]{background:#73737370}
+body {
+  margin: 0;
+  background: #fcfcfb;
+  height: 100dvh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+main {
+  width: 96vw;
+  font:
+    clamp(14px, 3.6vw, 20px)/1.72 Georgia,
+    serif;
+  color: #595958;
+}
+p {
+  margin: 12px 6vw;
+}
+a {
+  color: #141414;
+  font-style: italic;
+  text-underline-offset: 4px;
+  touch-action: none;
+}
+
+main{background:#fcfcfbd9;border-radius:24px;width:88vw}
+body{background:linear-gradient(rgba(248,248,248,.54),rgba(248,248,248,.54)),url("./scene.jpg") center/cover no-repeat!important}
+main{overflow:visible;max-height:92dvh;box-shadow:0 8px 30px #15204010}
+@media(max-height:480px){main{font-size:14px;line-height:1.5}p{margin:10px 5vw}}
+main{max-width:480px}
+main>div{border-radius:22px}
